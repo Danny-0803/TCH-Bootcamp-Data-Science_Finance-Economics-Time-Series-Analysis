@@ -18,6 +18,11 @@ baseRadius = "4px"
 buttonRadius = "4px"
 showWidgetBorder = true
 showSidebarBorder = true
+# light colors also live here, so older Streamlit versions (no light/dark sections) still get the right look
+backgroundColor = "#F3EFE8"
+secondaryBackgroundColor = "#EAE5DC"
+textColor = "#151412"
+primaryColor = "#B23A1E"
 
 # contrast checked: text >= 4.5:1, accent fill with white text >= 4.5:1, borders ~2.6-3.4:1
 [theme.light]
@@ -46,12 +51,33 @@ backgroundColor = "#EAE5DC"
 [theme.dark.sidebar]
 backgroundColor = "#1D1B18"
 
+# one entry per weight (plain numbers work on old and new Streamlit versions)
 [[theme.fontFaces]]
 family = "JetBrains Mono"
 url = "app/static/fonts/JetBrainsMono.ttf"
-weight = "100 800"
+weight = 400
+
+[[theme.fontFaces]]
+family = "JetBrains Mono"
+url = "app/static/fonts/JetBrainsMono.ttf"
+weight = 500
+
+[[theme.fontFaces]]
+family = "JetBrains Mono"
+url = "app/static/fonts/JetBrainsMono.ttf"
+weight = 700
 
 [[theme.fontFaces]]
 family = "Inter Tight"
 url = "app/static/fonts/InterTight.ttf"
-weight = "100 900"
+weight = 700
+
+[[theme.fontFaces]]
+family = "Inter Tight"
+url = "app/static/fonts/InterTight.ttf"
+weight = 800
+
+[[theme.fontFaces]]
+family = "Inter Tight"
+url = "app/static/fonts/InterTight.ttf"
+weight = 900
